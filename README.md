@@ -1,18 +1,25 @@
-# Facebook-clone-repository
-
 # 📘 MeraBook — A Modern Social Networking Platform
 
-\<p align="center">
-&#x20; \<img src="images/merabook-banner.png" alt="MeraBook Banner" width="100%">
-\</p>
+<p align="center">
+  <img src="images/merabook-banner.png" alt="MeraBook Banner" width="100%">
+</p>
 
-\<h1 align="center">🌐 MeraBook\</h1>
+<h1 align="center">🌐 MeraBook</h1>
 
-\<p align="center">   \<b>Connect. Share. Discover. Belong.\</b> \</p>
+<p align="center">
+  <b>Connect. Share. Discover. Belong.</b>
+</p>
 
-\<p align="center">   A modern Facebook-inspired social networking website built with HTML and CSS. \</p>
+<p align="center">
+  A modern Facebook-inspired social networking website built with HTML and CSS.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-MeraBook-blue?style=for-the-badge](https://img.shields.io/badge/Project-MeraBook-blue?style=for-the-badge)" alt="Project">   \<img src="[https://img.shields.io/badge/HTML5-Frontend-orange?style=for-the-badge&logo=html5](https://img.shields.io/badge/HTML5-Frontend-orange?style=for-the-badge\&logo=html5)" alt="HTML5">   \<img src="[https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge&logo=css3](https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge\&logo=css3)" alt="CSS3">   \<img src="[https://img.shields.io/badge/Status-Under%20Development-yellow?style=for-the-badge](https://img.shields.io/badge/Status-Under%20Development-yellow?style=for-the-badge)" alt="Status"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-MeraBook-blue?style=for-the-badge" alt="Project">
+  <img src="https://img.shields.io/badge/HTML5-Frontend-orange?style=for-the-badge&logo=html5" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Styling-blue?style=for-the-badge&logo=css3" alt="CSS3">
+  <img src="https://img.shields.io/badge/Status-Under%20Development-yellow?style=for-the-badge" alt="Status">
+</p>
 
 ---
 
@@ -25,6 +32,14 @@ Inspired by popular social media platforms, MeraBook provides a familiar and eng
 The project focuses on creating a visually appealing, responsive, and user-friendly frontend interface using modern HTML and CSS techniques.
 
 MeraBook is designed as a foundation for a future full-stack social media application with features such as authentication, real-time messaging, user profiles, notifications, and database-driven posts.
+
+---
+
+# 🖼️ Project Preview
+
+<p align="center">
+  <img src="images/merabook-homepage.png" alt="MeraBook Homepage Preview" width="100%">
+</p>
 
 ---
 
@@ -60,6 +75,10 @@ MeraBook is designed as a foundation for a future full-stack social media applic
 - Create Story interface.
 - Visually engaging story cards.
 
+<p align="center">
+  <img src="images/merabook-stories.png" alt="MeraBook Stories Section" width="90%">
+</p>
+
 ## 📝 Social Media Feed
 
 - User-generated post layout.
@@ -69,6 +88,10 @@ MeraBook is designed as a foundation for a future full-stack social media applic
 - Image-based posts.
 - Post interaction buttons.
 - Like, comment, and share UI.
+
+<p align="center">
+  <img src="images/merabook-feed.png" alt="MeraBook Social Feed" width="90%">
+</p>
 
 ## 👍 Post Interaction Interface
 
@@ -89,6 +112,10 @@ These are frontend interface elements in the current version.
 - Friends section.
 - Quick access to social connections.
 
+<p align="center">
+  <img src="images/merabook-contacts.png" alt="MeraBook Contacts Section" width="90%">
+</p>
+
 ## 📢 Sponsored Content Section
 
 - Advertisement cards.
@@ -108,17 +135,17 @@ MeraBook is designed to adapt to different screen sizes.
 
 # 🛠️ Tech Stack
 
-| Technology        | Purpose                 |
-| ----------------- | ----------------------- |
-| HTML5             | Website structure       |
-| CSS3              | Styling and layouts     |
-| Font Awesome      | Icons                   |
-| Google Fonts      | Typography              |
-| Unsplash          | Demo images             |
-| Random Avatar API | Demo profile images     |
-| VS Code           | Development environment |
-| Git               | Version control         |
-| GitHub            | Project hosting         |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and layouts |
+| Font Awesome | Icons |
+| Google Fonts | Typography |
+| Unsplash | Demo images |
+| Random Avatar API | Demo profile images |
+| VS Code | Development environment |
+| Git | Version control |
+| GitHub | Project hosting |
 
 ---
 
@@ -129,8 +156,17 @@ MeraBook/
 │
 ├── index.html
 ├── style.css
+│
 ├── images/
-│   └── merabook-banner.png
+│   ├── merabook-banner.png
+│   ├── merabook-homepage.png
+│   ├── merabook-stories.png
+│   ├── merabook-feed.png
+│   ├── merabook-contacts.png
+│   ├── profile.jpg
+│   ├── story1.jpg
+│   ├── story2.jpg
+│   └── post1.jpg
 │
 └── README.md
 ```
@@ -266,6 +302,36 @@ Planned technologies:
 
 ---
 
+# 📸 Screenshots
+
+Add your actual screenshots in the `images/` folder.
+
+## Homepage
+
+<p align="center">
+  <img src="images/merabook-homepage.png" alt="MeraBook Homepage" width="100%">
+</p>
+
+## Stories Section
+
+<p align="center">
+  <img src="images/merabook-stories.png" alt="MeraBook Stories" width="100%">
+</p>
+
+## Social Feed
+
+<p align="center">
+  <img src="images/merabook-feed.png" alt="MeraBook Feed" width="100%">
+</p>
+
+## Contacts Section
+
+<p align="center">
+  <img src="images/merabook-contacts.png" alt="MeraBook Contacts" width="100%">
+</p>
+
+---
+
 # 🧑‍💻 Development
 
 This project is being developed as a learning project to explore:
@@ -315,25 +381,24 @@ You are welcome to explore the code and use it as a learning reference.
 
 # 👨‍💻 Developer
 
-\<p align="center">
-&#x20; \<b>Developed with ❤️ by Hitesh Sai Koul\</b>
-\</p>
+<p align="center">
+  <b>Developed with ❤️ by Hitesh Sai Koul</b>
+</p>
 
-\<p align="center">
-&#x20; B.Tech CSE Student | Aspiring Software Developer
-\</p>
+<p align="center">
+  B.Tech CSE Student | Aspiring Software Developer
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/YOUR-USERNAME](https://github.com/YOUR-USERNAME)">GitHub Profile\</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/YOUR-USERNAME">GitHub Profile</a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you like this project, consider giving it a star!
-\</p>
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+</p>
 
-\<p align="center">
-&#x20; \<b>MeraBook — Your World. Your People. Your Stories.\</b>
-\</p>
-
+<p align="center">
+  <b>MeraBook — Your World. Your People. Your Stories.</b>
+</p>
