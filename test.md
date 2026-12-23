@@ -1,5 +1,1 @@
-<<<<<<< Updated upstream
-this is test
-=======
-thsi sis test
->>>>>>> Stashed changes
+test my patience
