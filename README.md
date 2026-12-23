@@ -310,7 +310,7 @@ You are welcome to explore the code and use it as a learning reference.
 
 B.Tech CSE Student | Aspiring Software Developer
 
-[GitHub Profile]([https://github.com/YOUR-USERNAME](https://github.com/ershseth225-blip))
+[GitHub Profile](https://github.com/ershseth225-blip)
 
 ---
 
