@@ -1,4 +1,4 @@
-# 📘 MeraBook — A Modern Social Networking Platform
+# Facebook-clone-repository
 
 <p align="center">
   <img src="images/merabook-banner.png" alt="MeraBook Banner" width="100%">
