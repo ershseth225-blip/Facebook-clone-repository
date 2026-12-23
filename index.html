@@ -1,26 +1,273 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Merabook | Social Network</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="nav-left">
+            <h1 class="logo">Merabook</h1>
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search Merabook">
+            </div>
+        </div>
+
+        <div class="nav-center">
+            <a href="#" class="active"><i class="fa-solid fa-house"></i></a>
+            <a href="#"><i class="fa-solid fa-user-group"></i></a>
+            <a href="#"><i class="fa-solid fa-video"></i></a>
+            <a href="#"><i class="fa-solid fa-store"></i></a>
+        </div>
+
+        <div class="nav-right">
+            <div class="nav-icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="nav-icon"><i class="fa-brands fa-facebook-messenger"></i></div>
+            <div class="nav-icon"><i class="fa-solid fa-bell"></i></div>
+            <img src="https://i.pravatar.cc/150?img=12" class="profile-img">
+        </div>
+
+    </nav>
+
+    <!-- MAIN CONTAINER -->
     <div class="container">
-        <div class="left">
-            <h1>Facebook</h1>
-            <p>Connect with friends and the world around you on Facebook.</p>
-        </div>
-        <div class="right">
-            <form action="">
-                <input type="text" placeholder="Email or Phone Number">
-                <input type="password" placeholder="Password">
-                <button>Log In</button>
-                <a href="#">Forgotten password?</a>
-                <hr>
-                <button>Create New Account</button>
-            </form>
-        </div>
+
+        <!-- LEFT SIDEBAR -->
+        <aside class="left-sidebar">
+
+            <div class="sidebar-item">
+                <img src="https://i.pravatar.cc/150?img=12">
+                <span>Hitesh Koul</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-user-group blue"></i>
+                <span>Friends</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-clock blue"></i>
+                <span>Memories</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-bookmark purple"></i>
+                <span>Saved</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-people-group green"></i>
+                <span>Groups</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-video red"></i>
+                <span>Video</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-store orange"></i>
+                <span>Marketplace</span>
+            </div>
+
+            <div class="sidebar-item">
+                <i class="fa-solid fa-chevron-down"></i>
+                <span>See More</span>
+            </div>
+
+        </aside>
+
+        <!-- FEED -->
+        <main class="feed">
+
+            <!-- STORIES -->
+            <div class="stories">
+
+                <div class="story create-story">
+                    <img src="https://i.pravatar.cc/300?img=12">
+                    <div class="create-icon">+</div>
+                    <p>Create Story</p>
+                </div>
+
+                <div class="story">
+                    <img src="https://i.pravatar.cc/300?img=33">
+                    <span class="story-name">Paarth</span>
+                </div>
+
+                <div class="story">
+                    <img src="https://i.pravatar.cc/300?img=47">
+                    <span class="story-name">Sneha</span>
+                </div>
+
+                <div class="story">
+                    <img src="https://i.pravatar.cc/300?img=11">
+                    <span class="story-name">Aryan</span>
+                </div>
+
+            </div>
+
+            <!-- CREATE POST -->
+            <div class="create-post">
+
+                <div class="post-top">
+                    <img src="https://i.pravatar.cc/150?img=12">
+                    <input type="text" placeholder="What's on your mind, Hitesh?">
+                </div>
+
+                <div class="post-options">
+                    <div class="option">
+                        <i class="fa-solid fa-video red"></i>
+                        <span>Live Video</span>
+                    </div>
+
+                    <div class="option">
+                        <i class="fa-solid fa-image green"></i>
+                        <span>Photo/Video</span>
+                    </div>
+
+                    <div class="option">
+                        <i class="fa-solid fa-face-smile orange"></i>
+                        <span>Feeling</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- POST 1 -->
+            <div class="post">
+
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/150?img=33">
+
+                    <div>
+                        <h4>Paarth Gupta</h4>
+                        <small>2 hours ago · <i class="fa-solid fa-earth-americas"></i></small>
+                    </div>
+
+                    <i class="fa-solid fa-ellipsis post-menu"></i>
+                </div>
+
+                <div class="post-content">
+                    <p>Life is better when you are coding something amazing! 💻🔥</p>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                     class="post-image">
+
+                <div class="post-stats">
+                    <span><i class="fa-solid fa-thumbs-up"></i> 1.2K Likes</span>
+                    <span>245 Comments · 32 Shares</span>
+                </div>
+
+                <div class="post-actions">
+                    <button><i class="fa-solid fa-thumbs-up"></i> Like</button>
+                    <button><i class="fa-solid fa-comment"></i> Comment</button>
+                    <button><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+
+            </div>
+
+            <!-- POST 2 -->
+            <div class="post">
+
+                <div class="post-header">
+                    <img src="https://i.pravatar.cc/150?img=47">
+
+                    <div>
+                        <h4>Sneha koul</h4>
+                        <small>5 hours ago · <i class="fa-solid fa-earth-americas"></i></small>
+                    </div>
+
+                    <i class="fa-solid fa-ellipsis post-menu"></i>
+                </div>
+
+                <div class="post-content">
+                    <p>Some moments deserve to be remembered forever. ✨</p>
+                </div>
+
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                     class="post-image">
+
+                <div class="post-stats">
+                    <span><i class="fa-solid fa-thumbs-up"></i> 856 Likes</span>
+                    <span>98 Comments · 12 Shares</span>
+                </div>
+
+                <div class="post-actions">
+                    <button><i class="fa-solid fa-thumbs-up"></i> Like</button>
+                    <button><i class="fa-solid fa-comment"></i> Comment</button>
+                    <button><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right-sidebar">
+
+            <div class="sponsored">
+                <h3>Sponsored</h3>
+
+                <div class="sponsor-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+                    <div>
+                        <h4>Tech World</h4>
+                        <p>Learn coding and build your future.</p>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="contacts">
+                <div class="contacts-header">
+                    <h3>Contacts</h3>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+
+                <div class="contact">
+                    <img src="https://i.pravatar.cc/150?img=11">
+                    <span>Aditya Singh</span>
+                    <div class="online"></div>
+                </div>
+
+                <div class="contact">
+                    <img src="https://i.pravatar.cc/150?img=25">
+                    <span>Priya Sharma</span>
+                    <div class="online"></div>
+                </div>
+
+                <div class="contact">
+                    <img src="https://i.pravatar.cc/150?img=59">
+                    <span>Rohan Gupta</span>
+                    <div class="online"></div>
+                </div>
+
+                <div class="contact">
+                    <img src="https://i.pravatar.cc/150?img=68">
+                    <span>Simran Kaur</span>
+                    <div class="online"></div>
+                </div>
+
+            </div>
+
+        </aside>
+
     </div>
+
 </body>
 </html>
